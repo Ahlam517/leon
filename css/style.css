@@ -184,9 +184,8 @@ header .links ul li:not(:last-child) {
   border-radius: 20px;
   padding: 20px;
   text-align: center;
-  box-shadow: 5px 5px 5px 5px var(--secondary-color);
-  transition:
-    all 0.3s ease-in;
+  box-shadow: 0 0 10px var(--secondary-color);
+  transition: all 0.3s ease-in;
 }
 .feature .feat i {
   color: var(--main-color);
@@ -235,7 +234,7 @@ header .links ul li:not(:last-child) {
   margin-bottom: 15%;
   border-radius: 20px;
   padding: 30px 20px;
-  box-shadow: 5px 5px  5px 5px var(--secondary-color);
+  box-shadow: 0 0 10px var(--secondary-color);
   transition: all 0.3s;
 }
 .services .services-content .srv i {
@@ -253,19 +252,19 @@ header .links ul li:not(:last-child) {
   margin: 0 0 20px;
 }
 .services .services-content .srv:hover {
-    background-color: var(--secondary-color);
-    i{
-        color: var(--second-color);
-        transform: scale(1.2);
+  background-color: var(--secondary-color);
+  i {
+    color: var(--second-color);
+    transform: scale(1.2);
+  }
+  .text {
+    p {
+      color: var(--second-color);
     }
-    .text{
-        p{
-            color: var(--second-color);
-        }
-        h3{
-            color: var(--main-color);
-        }
+    h3 {
+      color: var(--main-color);
     }
+  }
 }
 .services .services-content .col figure {
   text-align: center;
@@ -302,14 +301,16 @@ header .links ul li:not(:last-child) {
 }
 .portfolio .container .portfolio-content .card {
   background-color: white;
+}
+.portfolio .container .portfolio-content .card figure {
   overflow: hidden;
+  margin: 0;
 }
-.portfolio .container .portfolio-content .card img{
-  transition: transform 0.3s;
-
+.portfolio .container .portfolio-content .card img {
+  transition: transform 0.4s;
 }
-.portfolio .container .portfolio-content .card img:hover{
-  transform: scale(1.1);
+.portfolio .container .portfolio-content .card img:hover {
+  transform: scale(1.2);
 }
 .portfolio .container .portfolio-content .card .text {
   padding: 20px;
